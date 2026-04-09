@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portfolio — Kelvin Sewa</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- ── NAVIGATION ── -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="home" class="nav-logo">KS<span class="dot">.</span></a>
+      <ul class="nav-links">
+        <li><a href="home">Home</a></li>
+        <li><a href="about">About</a></li>
+        <li><a href="skills">Skills</a></li>
+        <li><a href="projects">Projects</a></li>
+        <li><a href="contact">Contact</a></li>
+      </ul>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ── HERO ── -->
+  <section class="hero" id="home">
+    <div class="hero-text">
+      <p class="hero-greeting">Hello, I'm</p>
+      <h1 class="hero-name">Kelvin<br/>Sewa</h1>
+      <p class="hero-title">Full-Stack Developer <span class="amp">&</span> UI Designer</p>
+      <p class="hero-tagline">I craft clean, purposeful digital experiences that live at the intersection of design and code.</p>
+      <a href="#projects" class="btn btn-primary">View My Work</a>
+    </div>
+    <div class="hero-image">
+      <div class="img-frame">
+        <img src="image-4.jpg" alt="Kelvin Sewa" />
+      </div>
+      <div class="hero-shape"></div>
+    </div>
+  </section>
+
+  <!-- ── ABOUT ── -->
+  <section class="about" id="about">
+    <div class="section-label">About</div>
+    <div class="about-inner">
+      <div class="about-text">
+        <h2>A developer who thinks in systems and builds with intention.</h2>
+        <p>
+          I'm Kelvin Sewa, a passionate Full-Stack Developer and UI Designer based in Kampala, Uganda. With a deep love for problem-solving and clean code, I build web applications that are not only functional but visually compelling. My journey in tech started with a fascination for how digital tools shape the way people interact with the world — and that curiosity has never left me.
+        </p>
+        <p>
+          I hold a Bachelor of  Information Technology from Muteeas 1 University, where I developed a strong foundation in algorithms, data structures, and software engineering principles. Beyond academics, I've spent countless hours exploring open-source projects, contributing to community tech initiatives in East Africa, and honing my craft through real-world freelance work.
+        </p>
+        <p>
+          My career goal is to build scalable, accessible web products for African startups and global companies alike — software that solves real problems for real people. I believe technology should be inclusive, elegant, and impactful.
+        </p>
+        <div class="about-edu">
+          <div class="edu-item">
+            <span class="edu-year">2020 – 2024</span>
+            <span class="edu-detail">BSc. Information Technology — Muteesa 1 Royal University</span>
+          </div>
+          <div class="edu-item">
+            <span class="edu-year">2023</span>
+            <span class="edu-detail">AWS Certified Cloud Practitioner</span>
+          </div>
+        </div>
+        <a href="#" class="btn btn-outline">Download CV</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── SKILLS ── -->
+  <section class="skills" id="skills">
+    <div class="section-label">Skills</div>
+    <h2>Technologies I work with</h2>
+    <div class="skills-grid">
+      <div class="skill-card">
+        <div class="skill-icon">⟨/⟩</div>
+        
+        <div class="skill-icon">JS</div>
+        <h3>JavaScript</h3>
+        <p>ES6+, DOM manipulation, async programming, and APIs.</p>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon">Py</div>
+        <h3>Python</h3>
+        <p>Scripting, data analysis, Flask backends, and automation.</p>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon">⎇</div>
+       
+        <div class="skill-icon">✦</div>
+        <h3>UI Design</h3>
+        <p>Figma prototyping, design systems, and user-centered interfaces.</p>
+      </div>
+      <div class="skill-card">
+        <div class="skill-icon">SQL</div>
+        <h3>Databases</h3>
+        <p>PostgreSQL, MySQL, and NoSQL databases with efficient querying.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── PROJECTS ── -->
+  <section class="projects" id="projects">
+    <div class="section-label">Projects</div>
+    <h2>Selected Work</h2>
+    <div class="projects-grid">
+
+      <div class="project-card">
+        <div class="Project-Website-KPI-dashboard.jpg">
+          <div class="project-overlay">
+            <a href="https://github.com/ssewakiryangakelvin-star" class="btn btn-sm">View Project →</a>
+          </div>
+          <div class="project-mockup">
+            <div class="mockup-bar"></div>
+            <div class="mockup-content">
+              <div class="mockup-line w80"></div>
+              <div class="mockup-line w60"></div>
+              <div class="mockup-block"></div>
+              <div class="mockup-line w90"></div>
+            </div>
+          </div>
+        </div>
+        <div class="project-info">
+          <span class="project-tag">Web App</span>
+          <h3>ShopEasy E-Commerce</h3>
+          <p>A full-stack e-commerce platform with cart management, user authentication, and Stripe payment integration built with React and Node.js.</p>
+          <a href="https://github.com/ssewakiryangakelvin-star" class="project-link">View Project →</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-img project-img-2">
+          <div class="project-overlay">
+            <a href="#" class="btn btn-sm">View Project →</a>
+          </div>
+          <div class="project-mockup">
+            <div class="mockup-bar"></div>
+            <div class="mockup-content">
+              <div class="mockup-stats">
+                <div class="stat-box"></div>
+                <div class="stat-box"></div>
+                <div class="stat-box"></div>
+              </div>
+              <div class="mockup-chart"></div>
+            </div>
+          </div>
+        </div>
+        <div class="project-info">
+          <span class="project-tag">Dashboard</span>
+          <h3>Analytics Dashboard</h3>
+          <p>A real-time data visualization dashboard for tracking KPIs, built with Python (Flask), Chart.js, and a PostgreSQL backend with live updates.</p>
+          <a href="https://github.com/ssewakiryangakelvin-star" class="project-link">View Project →</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-img project-img-3">
+          <div class="project-overlay">
+            <a href="https://github.com/ssewakiryangakelvin-star" class="btn btn-sm">View Project →</a>
+          </div>
+          <div class="project-mockup">
+            <div class="mockup-bar"></div>
+            <div class="mockup-content">
+              <div class="mockup-cards">
+                <div class="mini-card"></div>
+                <div class="mini-card"></div>
+              </div>
+              <div class="mockup-line w70"></div>
+              <div class="mockup-line w50"></div>
+            </div>
+          </div>
+        </div>
+        <div class="project-info">
+          <span class="project-tag">Mobile-First</span>
+          <h3>TaskFlow App</h3>
+          <p>A productivity and task management app with drag-and-drop kanban boards, team collaboration features, and local storage persistence.</p>
+          <a href="https://github.com/ssewakiryangakelvin-sta" class="project-link">View Project →</a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ── CONTACT ── -->
+  <section class="contact" id="contact">
+    <div class="section-label">04 — Contact</div>
+    <div class="contact-inner">
+      <div class="contact-left">
+        <h2>Let's build something<br/> together.</h2>
+        <p>Whether it's a freelance project, a job opportunity, or just a conversation about tech — my inbox is always open.</p>
+        <div class="contact-details">
+          <div class="contact-item">
+            <span class="contact-icon">✉</span>
+            <a href="mailto:ssewakiryangakelvin@gmail.com">ssewakiryangakelvin@gmail.com</a>
+          </div>
+          <div class="contact-item">
+            <span class="contact-icon">☏</span>
+            <a href="tel:+256704618621">+256 704618621</a>
+          </div>
+        </div>
+        <div class="social-links">
+          <a href="https://github.com/ssewakiryangakelvin-star" class="social-btn">GitHub</a>
+          <a href="https://www.linkedin.com/in/ssewakiryanga-kelvin-a651983b9/" class="social-btn">LinkedIn</a>
+          <a href="https://x.com/sewako256" class="social-btn">Twitter</a>
+        </div>
+      </div>
+      <div class="contact-right">
+        <form class="contact-form">
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" placeholder="Your full name" />
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" placeholder="your@email.com" />
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" rows="5" placeholder="Tell me about your project..."></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary full-width">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ── FOOTER ── -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <p class="footer-copy">© <span id="year"></span> Kelvin Sewa. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    // Year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Sticky nav
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 50);
+    });
+
+    // Hamburger
+    const hamburger = document.getElementById('hamburger');
+    const navLinks = document.querySelector('.nav-links');
+    hamburger.addEventListener('click', () => {
+      navLinks.classList.toggle('open');
+      hamburger.classList.toggle('active');
+    });
+
+    // Close nav on link click (mobile)
+    document.querySelectorAll('.nav-links a').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('open');
+        hamburger.classList.remove('active');
+      });
+    });
+
+    // Intersection observer for fade-in
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => {
+        if (e.isIntersecting) {
+          e.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.skill-card, .project-card, .about-text, .contact-left, .contact-right').forEach(el => {
+      el.classList.add('fade-up');
+      observer.observe(el);
+    });
+  </script>
+</body>
+</html>
